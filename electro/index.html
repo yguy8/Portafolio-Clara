@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Electro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="icon" type="image/png" href="https://media.istockphoto.com/id/2050286529/th/%E0%B9%80%E0%B8%A7%E0%B8%84%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C/%E0%B9%84%E0%B8%AD%E0%B8%84%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A1%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%84%E0%B8%AD%E0%B8%A1%E0%B8%9E%E0%B8%B4%E0%B8%A7%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%83%E0%B8%99%E0%B9%80%E0%B8%A7%E0%B8%81%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C-%E0%B9%82%E0%B8%A5%E0%B9%82%E0%B8%81%E0%B9%89.jpg?s=170667a&w=0&k=20&c=efU7C4c5oghsSqed5VpxzxQN_87YwRSm0lnvhe59p-o=" />
+    </head>
+    <body>
+    <header class="topbar">
+        <div class="container topbar-inner">
+        <div class="brand-group">
+            <a href="../" class="portfolio-back" title="Volver al portafolio principal">Portafolio</a>
+            <button class="brand" id="btn-home" aria-label="Ir al inicio de Electro">
+            <!-- Logo SVG inline -->
+            <svg class="brand-logo" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="4" width="16" height="16" rx="3" />
+                <rect x="9" y="9" width="6" height="6" />
+                <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" />
+            </svg>
+            <span>Electro</span>
+            </button>
+        </div>
+
+        <nav class="nav">
+            <button class="nav-link active" data-view="inicio">Camino para aprender</button>
+            <button class="nav-link" data-view="proyectos">Proyectos</button>
+        </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- VISTA 1: INICIO Y CAMINO -->
+        <section id="view-inicio" class="view active">
+        <div class="hero">
+            <h1>Electro</h1>
+            <p class="subtitle">
+            Un espacio dedicado a mis proyectos de hardware y sistemas embebidos, junto con el camino que recomiendo si quieres aprender desde cero entendiendo el <strong>porqué</strong> detrás de cada circuito.
+            </p>
+            <div class="hero-actions">
+            <button class="btn btn-primary" id="ir-proyectos">Explorar proyectos</button>
+            </div>
+        </div>
+
+        <div id="mapa-sitio" class="mapa-card">
+            <h2>Camino para aprender</h2>
+            <p class="hint">Haz clic en la ruta teórica o salta directo a las prácticas por placa.</p>
+            <div id="arbol-aprendizaje" class="tree-container"></div>
+        </div>
+        </section>
+
+        <!-- VISTA 2: LISTADO DE PROYECTOS -->
+        <section id="view-proyectos" class="view">
+        <div class="section-header">
+            <div>
+            <h2>Proyectos</h2>
+            <p class="subtitle">Circuitos documentados con el problema que resuelven, su código y ideas para llevarlos más lejos.</p>
+            </div>
+            <div class="filtros" id="filtros-categoria"></div>
+        </div>
+        <div id="lista-proyectos" class="proyectos-grid"></div>
+        </section>
+
+        <!-- VISTA 3: DETALLE DE PROYECTO -->
+        <section id="view-detalle" class="view">
+        <button class="btn btn-outline btn-back" id="btn-volver">← Volver</button>
+        <article id="contenido-detalle" class="detalle-card"></article>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+        <p>"Lo que hace a un ingeniero no es copiar, sino ingeniárselas."</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    </body>
+</html>
