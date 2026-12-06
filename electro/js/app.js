@@ -64,7 +64,30 @@ const DATA = {
       foto: null,
       resumen: "Lectura de entradas digitales con pulsador/botón.",
       explicacion: "Entender cómo lee el microcontrolador un estado alto/bajo y cómo evitar lecturas ambiguas.",
-      codigo: `// Pega aquí el código de Boton\nvoid setup() {\n  \n}\n\nvoid loop() {\n  \n}`,
+      codigo: `int buttonPin = 4;
+        int ledPin = 2;
+        int buttonRead;
+        int dt = 500;
+
+        void setup() {
+          // put your setup code here, to run once:
+          Serial.begin(9660);
+          pinMode(buttonPin, INPUT);
+          pinMode(ledPin, OUTPUT);
+        }
+
+        void loop() {
+          // put your main code here, to run repeatedly:
+          buttonRead = digitalRead(buttonPin);
+          Serial.println(buttonRead);
+          delay(dt);
+
+          if (buttonRead = 0) {
+            digitalWrite(ledPin, 1);
+          } else {
+            digitalWrite(ledPin, 0);
+        }
+    `,
       recurso: "Pulsador, resistencias pull-up/pull-down o INPUT_PULLUP y pin digital.",
       mejoras: "Implementa detección de flanco o antirrebote por tiempo sin usar delay()."
     },
