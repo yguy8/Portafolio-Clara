@@ -150,49 +150,6 @@ h2 {
   font-size: larger;
 }
 
-
-/*stack tecnológico*/
-.tech-chip {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 18px;
-  width: 90px;
-  height: 90px;
-  background-color: var(--bg-hover); 
-  border: 2px solid var(--linea-color);
-  border-radius: 12px;
-  cursor: default; 
-  user-select: none;
-  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-  
-}
-
-.tech-chip:hover {
-  background-color: var(--bg-principal);
-  border-color: var(--color-destacado);
-  transform: scale(1.1);
-}
-
-.tech-chip i {
-  font-size: 2rem;
-  color: var(--texto-principal) !important; 
-  transition: color 0.3s ease;
-}
-
-.tech-chip:hover i {
-  color: var(--color-destacado) !important;
-}
-
-.tech-chip span {
-  font-size: 0.75rem;
-  font-weight: 800;
-  color: var(--texto-principal);
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-}
-
 /*Tarjetas de los proyectos*/
 .tarjeta {
   background-color: var(--bg-acento);
